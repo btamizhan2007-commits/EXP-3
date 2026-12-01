@@ -51,18 +51,18 @@ contract LuxurySupplyChain {
 # Expected Output:
 A luxury good (e.g., a Rolex watch) is registered on-chain.
 
-
 Ownership is transferred at every checkpoint.
 
-
 Buyers can check the authenticity before purchasing.
-
 
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
 
-
 Teaches real-world supply chain use cases.
+# output:
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b791fdc8-9fd4-41f9-bbac-3250cb17ce3d" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9186d324-65cd-4902-a304-97293d76e577" />
 
 # RESULT : 
-
+Thus a smart contract that tracks the supply chain of luxury goods ensuring authenticaly is executed sucessfully
